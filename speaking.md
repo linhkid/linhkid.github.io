@@ -59,6 +59,24 @@ permalink: /speaking/
    margin-bottom: 1rem;
 }
 
+.video-embed {
+   position: relative;
+   width: 100%;
+   aspect-ratio: 16 / 9;
+   margin-bottom: 1rem;
+   border-radius: 8px;
+   overflow: hidden;
+   background: #000;
+}
+
+.video-embed iframe {
+   position: absolute;
+   inset: 0;
+   width: 100%;
+   height: 100%;
+   border: 0;
+}
+
 .event-title {
    color: #631919;
    margin-bottom: 0.5rem;
@@ -148,6 +166,25 @@ summary:hover h2 {
 
 <details open>
 <summary><h2>2026</h2></summary>
+
+<div class="event-container">
+   <h3 class="event-title">Phần không thể mã hóa (The Part That Can't Be Encoded) - Big Sister Podcast EP.03</h3>
+   <div class="event-meta">YouTube Podcast Guest - Big Sister by Cô Em Trendy - September 2026</div>
+   <div class="video-embed">
+       <iframe src="https://www.youtube-nocookie.com/embed/kL7mcG1lNdM" title="Phần không thể mã hóa - Big Sister EP.03" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+   </div>
+   <div class="event-description">
+       <p>Does AI have a survival instinct? And what is uniquely human that machines will never learn from us?</p>
+       <p>On Big Sister, a Vietnamese podcast by Cô Em Trendy, I talked openly about the big picture of AI today and what it is like to be a woman working in this billion-dollar industry.</p>
+       <p>Topics we covered:</p>
+       <p>▪ Machines work 24/7, and that capacity should go into helping people live better</p>
+       <p>▪ Why building a super-powerful AI system with no brakes is a real worry</p>
+       <p>▪ Anxiety and sadness are a normal part of being human</p>
+       <p>▪ Intuition doesn't come from nowhere: it is the logic of emotion</p>
+       <p>▪ You don't have to force yourself to be strong: relax, be brave, and know you are not alone</p>
+   </div>
+   <a href="https://www.youtube.com/watch?v=kL7mcG1lNdM" class="event-link" target="_blank">Watch on YouTube</a>
+</div>
 
 <div class="event-container">
    <h3 class="event-title">Beyond Autocomplete: How Agentic AI Solves the Enterprise Design Bottleneck</h3>
