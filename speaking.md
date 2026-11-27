@@ -6,6 +6,8 @@ permalink: /speaking/
 
 <script data-goatcounter="https://linhkid.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
+<link rel="stylesheet" href="/assets/css/carousel.css">
+<script src="/assets/js/carousel.js" defer></script>
 <style>
 .event-stats {
     margin-top: 1rem;
@@ -165,8 +167,7 @@ summary:hover h2 {
 <div class="event-container">
    <h3 class="event-title">Crossing the GenAI Chasm: From Potential to Real-World Impact</h3>
    <div class="event-meta">NUS-ISS Insight Series Panel - April 2026</div>
-   <img src="/assets/img/24Apr.JPG" alt="NUS-ISS Insight Series - Crossing the GenAI Chasm" class="event-image">
-   <div class="event-description">
+   <img src="/assets/img/24Apr.JPG" alt="NUS-ISS Insight Series - Crossing the GenAI Chasm" class="event-image">   <div class="event-description">
        <p>Unpacking what it takes to turn GenAI into real business impact. From pilots to scale, industry leaders break down why many GenAI initiatives struggle to move forward, and what it takes to design for real, sustained value.</p>
 
        <p>Joined fellow speakers Mr BoonNam Goh, Mr Adrian Lee, and Dr Ivan J. on the NUS-ISS Insight Series panel for a conversation aimed at those exploring GenAI or driving transformation initiatives in their organizations.</p>

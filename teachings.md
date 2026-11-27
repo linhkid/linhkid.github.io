@@ -6,6 +6,8 @@ permalink: /teachings_conferences/
 
 <script data-goatcounter="https://linhkid.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
+<link rel="stylesheet" href="/assets/css/carousel.css">
+<script src="/assets/js/carousel.js" defer></script>
 <style>
 .event-stats {
     margin-top: 1rem;

@@ -4,6 +4,8 @@ title: Projects
 ---
 <script data-goatcounter="https://linhkid.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
+<link rel="stylesheet" href="/assets/css/carousel.css">
+<script src="/assets/js/carousel.js" defer></script>
 <style>
 .project-card {
     border: 1px solid #e1e4e8;
