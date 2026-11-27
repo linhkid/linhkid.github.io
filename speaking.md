@@ -168,6 +168,19 @@ summary:hover h2 {
 <summary><h2>2026</h2></summary>
 
 <div class="event-container">
+   <h3 class="event-title">Gemini, What Am I Looking At: Shipping a Spatial AI App with AI Studio, Gemini 3.8 Flash and Cloud Run</h3>
+   <div class="event-meta">DevFest GDG Cloud Hanoi 2026 - October 2026</div>
+   <img src="/assets/img/devfestcloudhanoi26.png" alt="DevFest Cloud Hanoi 2026 - Gemini, What Am I Looking At" class="event-image">
+   <div class="event-description">
+       <p>At DevFest Cloud Hanoi 2026, I walked attendees through building and deploying a spatial AI application: an AI that can perceive and understand the environment around it.</p>
+       <p>The session showed how to combine Google AI Studio, Gemini 3.8 Flash, Gemini 4 Argon and Cloud Run to go from idea to a shipped app, with practical insights into developing and deploying advanced AI applications.</p>
+       <p>📅 Date: Saturday, October 31, 2026 | 13:00 – 17:30</p>
+       <p>📍 Venue: Mövenpick Living West Hanoi</p>
+   </div>
+   <a href="https://gdgcloudhanoi.dev/events/devfest-cloud-2026" class="event-link" target="_blank">Event Details</a>
+</div>
+
+<div class="event-container">
    <h3 class="event-title">AI Riser Vietnam 2026 Demo Day Closing Keynote: Growing Your Project with Google AI</h3>
    <div class="event-meta">AI Riser Vietnam 2026 Demo Day - Keynote Speaker & Judge - October 2026</div>
    <img src="/assets/img/airiservn26.JPEG" alt="AI Riser Vietnam 2026 Demo Day - Growing your project with Google AI" class="event-image">
