@@ -168,6 +168,24 @@ summary:hover h2 {
 <summary><h2>2026</h2></summary>
 
 <div class="event-container">
+   <h3 class="event-title">AI Riser Vietnam 2026 Demo Day Closing Keynote: Growing Your Project with Google AI</h3>
+   <div class="event-meta">AI Riser Vietnam 2026 Demo Day - Keynote Speaker & Judge - October 2026</div>
+   <img src="/assets/img/airiservn26.JPEG" alt="AI Riser Vietnam 2026 Demo Day - Growing your project with Google AI" class="event-image">
+   <div class="event-description">
+       <p>A closing keynote delivered from the perspective of an AI Riser judge and practicing AI founder. Beyond evaluating the top pitches, this talk aimed to inspire builders to move boldly from prototype to product with Google AI, unpacking practical next steps, key AI trends, and the relentless execution needed to scale beyond the competition.</p>
+       <p>Beyond vibe coding: what's next? In this talk, I took a deep dive into AI Studio and Skills on Antigravity.</p>
+       <p>About the event: after thousands of developers got hands-on with #VibeCoding and #BuildWithGoogleAI, the Top 10 teams from AI Riser Vietnam 2026 showcased their final products at Demo Day. Attendees could:</p>
+       <p>▪ Network with Googlers, GDEs, and tech leaders from the local ecosystem</p>
+       <p>▪ Watch the Top 10 finalists pitch and demo</p>
+       <p>▪ Explore interactive booths and experience the solutions firsthand</p>
+       <p>▪ Vote for their favorite project and win exclusive giveaways</p>
+       <p>📅 Date & Time: October 8, 2026 | 13:30 – 16:30</p>
+       <p>📍 Venue: GEM Center, District 1, HCMC</p>
+   </div>
+   <a href="https://rsvp.withgoogle.com/events/ai-riser-demo-day?pli=1" class="event-link" target="_blank">Event Details</a>
+</div>
+
+<div class="event-container">
    <h3 class="event-title">Phần không thể mã hóa (The Part That Can't Be Encoded) - Big Sister Podcast EP.03</h3>
    <div class="event-meta">YouTube Podcast Guest - Big Sister by Cô Em Trendy - September 2026</div>
    <div class="video-embed">

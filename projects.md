@@ -156,6 +156,20 @@ h3 { color: #7d3f3f; }
 
 <div class="project-card">
     <div class="project-header">
+        <h3 class="project-title">Judge and Speaker at AI Collusion Research Sprint (Apart Research x AE Studio x Poseidon Research)</h3>
+    </div>
+    <img src="/assets/img/linh_sprintcollusion26.png" alt="AI Collusion Research Sprint - Judge and Speaker">
+    <p>I led a session giving an overview of AI collusion research, focused on the topics most useful for participants of the AI Collusion Research Sprint (October 23–25, 2026), and served as a judge for the sprint.</p>
+    <p>The session drew on my work on <a href="https://arxiv.org/abs/2604.03968"><strong>TraceGuard: Structured Multi-Dimensional Monitoring as a Collusion-Resistant Control Protocol</strong></a>, which explores methods to prevent AI monitors from colluding with the agents they observe.</p>
+    <div class="project-links">
+        <a href="https://luma.com/ai-collusion-research-sprint-khanh-linh-nguyen">🎤 Session</a>
+        <a href="https://apartresearch.com/sprints/ai-collusion-research-sprint-2026-10-23-to-2026-10-25">🌐 Research Sprint</a>
+        <a href="https://arxiv.org/abs/2604.03968">📄 TraceGuard Paper</a>
+    </div>
+</div>
+
+<div class="project-card">
+    <div class="project-header">
         <h3 class="project-title">AI Safety Vietnam - Fall Research Fellowship 2025</h3>
     </div>
     <img src="/assets/img/antoan.ai-fellowship.png" alt="AI Safety Vietnam Fellowship">
