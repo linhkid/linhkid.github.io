@@ -168,6 +168,25 @@ summary:hover h2 {
 <summary><h2>2026</h2></summary>
 
 <div class="event-container">
+   <h3 class="event-title">DevFest GDG Hanoi 2026 Keynote: What's Next in the AI Era?</h3>
+   <div class="event-meta">DevFest GDG Hanoi 2026 - Keynote Speaker - November 2026</div>
+   <img src="/assets/img/devfesthanoi26.jpeg" alt="DevFest GDG Hanoi 2026 Keynote - What's next in AI era?" class="event-image">
+   <img src="/assets/img/linh_devfest26.JPG" alt="Linh delivering the DevFest GDG Hanoi 2026 keynote" class="event-image">
+   <div class="event-description">
+       <p>My keynote, "What's Next in the AI Era?", gave a comprehensive overview of Google's rapidly evolving AI ecosystem. Developers face a constant flood of new tools and updates, so the talk brought the key advancements together into one clear picture.</p>
+       <p>What the keynote covered:</p>
+       <p>▪ The latest generation of Gemini models and their capabilities in image generation, 3D space creation, and real-time conversation</p>
+       <p>▪ The growing field of AI Agents, from programming automation to interactive interfaces and 3D experiences</p>
+       <p>▪ Google's Agent ecosystem, including ADK, Gemini Skills, Web MCP, and A2UI Express</p>
+       <p>▪ Deploying and scaling AI Agents on Google Cloud, and pairing them with Edge AI models that run on-device, even without network connectivity</p>
+       <p>The goal was to give developers a solid understanding of Google's current AI landscape and where it is heading next.</p>
+       <p>📅 Date: Saturday, November 21, 2026 | 12:00 – 17:00</p>
+       <p>📍 Venue: CTM Palace, 131 Nguyễn Phong Sắc, Hanoi</p>
+   </div>
+   <a href="https://gdg.community.dev/events/details/google-gdg-ha-noi-presents-gdg-devfest-hanoi-2026/" class="event-link" target="_blank">Event Details</a>
+</div>
+
+<div class="event-container">
    <h3 class="event-title">Gemini, What Am I Looking At: Shipping a Spatial AI App with AI Studio, Gemini 3.8 Flash and Cloud Run</h3>
    <div class="event-meta">DevFest GDG Cloud Hanoi 2026 - October 2026</div>
    <img src="/assets/img/devfestcloudhanoi26.png" alt="DevFest Cloud Hanoi 2026 - Gemini, What Am I Looking At" class="event-image">
