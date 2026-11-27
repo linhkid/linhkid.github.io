@@ -171,6 +171,7 @@ summary:hover h2 {
    <h3 class="event-title">AI Riser Vietnam 2026 Demo Day Closing Keynote: Growing Your Project with Google AI</h3>
    <div class="event-meta">AI Riser Vietnam 2026 Demo Day - Keynote Speaker & Judge - October 2026</div>
    <img src="/assets/img/airiservn26.JPEG" alt="AI Riser Vietnam 2026 Demo Day - Growing your project with Google AI" class="event-image">
+   <img src="/assets/img/airiser262.JPEG" alt="AI Riser Vietnam 2026 Demo Day - closing keynote" class="event-image">
    <div class="event-description">
        <p>A closing keynote delivered from the perspective of an AI Riser judge and practicing AI founder. Beyond evaluating the top pitches, this talk aimed to inspire builders to move boldly from prototype to product with Google AI, unpacking practical next steps, key AI trends, and the relentless execution needed to scale beyond the competition.</p>
        <p>Beyond vibe coding: what's next? In this talk, I took a deep dive into AI Studio and Skills on Antigravity.</p>
