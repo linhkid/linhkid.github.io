@@ -6,7 +6,71 @@ title: Projects
         async src="//gc.zgo.at/count.js"></script>
 <link rel="stylesheet" href="/assets/css/carousel.css">
 <script src="/assets/js/carousel.js" defer></script>
+<script src="/assets/js/projects-filter.js" defer></script>
 <style>
+.project-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 24px;
+}
+
+.project-filters[hidden],
+.project-card[hidden] { display: none; }
+
+.project-filters button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 14px;
+    border: 1px solid #e1e4e8;
+    border-radius: 999px;
+    background: #f6f8fa;
+    color: #631919;
+    font: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.project-filters button:hover { border-color: #631919; }
+
+.project-filters button.is-active {
+    background: #631919;
+    border-color: #631919;
+    color: white;
+}
+
+.project-filter-count {
+    min-width: 20px;
+    padding: 0 6px;
+    border-radius: 999px;
+    background: rgba(99, 25, 25, 0.1);
+    font-size: 12px;
+    line-height: 20px;
+    text-align: center;
+}
+
+.project-filters button.is-active .project-filter-count { background: rgba(255, 255, 255, 0.25); }
+
+.project-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+    font-size: 13px;
+    color: #666;
+}
+
+.project-tag {
+    padding: 2px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.project-tag--technical { background: #f3e6e6; color: #631919; }
+.project-tag--community { background: #fdf0e1; color: #8a4b0f; }
+
 .project-card {
     border: 1px solid #e1e4e8;
     border-radius: 8px;
@@ -66,9 +130,21 @@ h1, h2 { color: #631919; }
 h3 { color: #7d3f3f; }
 </style>
 
-## Technical Projects
+<div class="project-filters" role="group" aria-label="Filter projects" hidden>
+    <button type="button" data-filter="all">All</button>
+    <button type="button" data-filter="technical">Technical</button>
+    <button type="button" data-filter="community">Community</button>
+</div>
 
-<div class="project-card">
+<!--
+  All projects live in one list and are shown newest first.
+  On each card set: data-category="technical" or "community", and data-date="YYYY-MM".
+  Add data-since="true" for ongoing work (label reads "Since Aug 2024").
+  Order in this file doesn't matter: the page sorts by data-date.
+-->
+<div class="project-list">
+
+<div class="project-card" data-category="technical" data-date="2026-07">
     <div class="project-header">
         <h3 class="project-title">Repairing Layouts After Design Changes: A Source-Conditioned Benchmark</h3>
     </div>
@@ -90,7 +166,7 @@ h3 { color: #7d3f3f; }
     </div>
 </div>
 
-<div class="project-card">
+<div class="project-card" data-category="technical" data-date="2026-04">
     <div class="project-header">
         <h3 class="project-title">Pallas-Forge: Auto-tuning Framework for Pallas Kernels on Google TPU</h3>
     </div>
@@ -103,7 +179,7 @@ h3 { color: #7d3f3f; }
     </div>
 </div>
 
-<div class="project-card">
+<div class="project-card" data-category="technical" data-date="2024-08" data-since="true">
     <div class="project-header">
         <h3 class="project-title">LLM & GenAI Projects at Obello</h3>
     </div>
@@ -115,7 +191,7 @@ h3 { color: #7d3f3f; }
 </div>
 
 
-<div class="project-card">
+<div class="project-card" data-category="technical" data-date="2024-11">
     <div class="project-header">
         <h3 class="project-title">Crafting Resilient AI: A Hands-on Workshop on Attacks, Defenses, and Alignment
 </h3>
@@ -128,7 +204,7 @@ h3 { color: #7d3f3f; }
     </div>
 </div>
 
-<div class="project-card">
+<div class="project-card" data-category="technical" data-date="2024-09">
     <div class="project-header">
         <h3 class="project-title">AI Alignment & Safety Research - Project Pressure-Sense</h3>
     </div>
@@ -140,7 +216,7 @@ h3 { color: #7d3f3f; }
     </div>
 </div>
 
-<div class="project-card">
+<div class="project-card" data-category="technical" data-date="2024-07">
     <div class="project-header">
         <h3 class="project-title">Gemini’s Open-Source Twin and The Rise of Small Language Model for Everyone</h3>
     </div>
@@ -152,9 +228,7 @@ h3 { color: #7d3f3f; }
     </div>
 </div>
 
-## Community Projects
-
-<div class="project-card">
+<div class="project-card" data-category="community" data-date="2026-10">
     <div class="project-header">
         <h3 class="project-title">Judge and Speaker at AI Collusion Research Sprint (Apart Research x AE Studio x Poseidon Research)</h3>
     </div>
@@ -168,7 +242,7 @@ h3 { color: #7d3f3f; }
     </div>
 </div>
 
-<div class="project-card">
+<div class="project-card" data-category="community" data-date="2025-07">
     <div class="project-header">
         <h3 class="project-title">AI Safety Vietnam - Fall Research Fellowship 2025</h3>
     </div>
@@ -182,7 +256,7 @@ h3 { color: #7d3f3f; }
     </div>
 </div>
 
-<div class="project-card">
+<div class="project-card" data-category="community" data-date="2024-03">
     <div class="project-header">
         <h3 class="project-title">ArXiv Digest Extra - Version 2</h3>
     </div>
@@ -196,7 +270,7 @@ This repository provides an enhanced daily digest for newly published arXiv pape
     </div>
 </div>
 
-<div class="project-card">
+<div class="project-card" data-category="community">
     <div class="project-header">
         <h3 class="project-title">NeuroPurrfect AI</h3>
     </div>
@@ -208,7 +282,7 @@ This repository provides an enhanced daily digest for newly published arXiv pape
 </div>
 
 
-<div class="project-card">
+<div class="project-card" data-category="community" data-date="2015" data-since="true">
     <div class="project-header">
         <h3 class="project-title">Beautiful Mind Vietnam</h3>
     </div>
@@ -218,6 +292,8 @@ This repository provides an enhanced daily digest for newly published arXiv pape
         <a href="https://beautifulmindvn.com/">🌐 Website</a>
         <a href="https://www.facebook.com/bemind.bmvn">🌐 Facebook Page</a>
     </div>
+</div>
+
 </div>
 
 ---
