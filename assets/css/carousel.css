@@ -1,0 +1,79 @@
+/* Auto image carousel: any .event-container / .project-card with 2+ direct <img> children */
+.img-carousel {
+    position: relative;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #f3f3f3;
+    touch-action: pan-y;
+}
+
+.img-carousel__track {
+    display: flex;
+    align-items: center;
+    transition: transform 0.6s ease;
+    will-change: transform;
+}
+
+.img-carousel__track > img {
+    flex: 0 0 100%;
+    width: 100%;
+    max-height: 800px;
+    object-fit: contain;
+    margin: 0 !important;
+    border-radius: 0 !important;
+    display: block;
+}
+
+.img-carousel__btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.45);
+    color: #fff;
+    font-size: 22px;
+    line-height: 40px;
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.2s ease, background 0.2s ease;
+}
+
+.img-carousel__btn:hover { background: rgba(99, 25, 25, 0.85); }
+.img-carousel:hover .img-carousel__btn,
+.img-carousel__btn:focus-visible { opacity: 1; }
+@media (hover: none) { .img-carousel__btn { opacity: 0.8; } }
+
+.img-carousel__btn--prev { left: 12px; }
+.img-carousel__btn--next { right: 12px; }
+
+.img-carousel__dots {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.img-carousel__dot {
+    width: 10px;
+    height: 10px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.7);
+    box-shadow: 0 0 2px rgba(0, 0, 0, 0.6);
+    cursor: pointer;
+}
+
+.img-carousel__dot.is-active { background: #631919; }
+
+@media (prefers-reduced-motion: reduce) {
+    .img-carousel__track { transition: none; }
+}
